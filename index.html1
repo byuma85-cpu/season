@@ -1,0 +1,1147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Micheal Gumisiriza — Refugee-Led Development, Partnerships & Writing</title>
+  <meta name="description" content="I am Micheal Gumisiriza, a Ugandan development practitioner, partnerships builder, trust weaver and an enabler of shifting power, agency and flexible resources to refugee-led and grassroots organisations across Africa." />
+  <link rel="preconnect" href="https://googleapis.com" />
+  <link rel="preconnect" href="https://gstatic.com" crossorigin />
+  <link href="https://googleapis.com" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-stone: #F9F8F5;
+      --bg-mist: #EBF0EC;
+      --bg-white: #FFFFFF;
+      --virunga-deep: #142B27;
+      --virunga-mid: #1F403A;
+      --terracotta: #C44D2C;
+      --terracotta-dark: #A33B1E;
+      --ink: #1B2120;
+      --ink-muted: #4E5C58;
+      --border: #D9E1DC;
+      --radius-lg: 18px;
+      --radius-md: 12px;
+      --shadow-soft: 0 14px 36px rgba(20, 43, 39, 0.08);
+      --max-w: 1120px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg-stone);
+      color: var(--ink);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    h1, h2, h3, .serif {
+      font-family: 'Fraunces', Georgia, serif;
+      font-weight: 600;
+      line-height: 1.2;
+      color: var(--virunga-deep);
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Navigation */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(249, 248, 245, 0.92);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-wrap {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 72px;
+    }
+
+    .brand {
+      font-family: 'Fraunces', Georgia, serif;
+      font-size: 1.2rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      color: var(--virunga-deep);
+    }
+
+    .brand span {
+      color: var(--terracotta);
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 28px;
+      list-style: none;
+      align-items: center;
+    }
+
+    .nav-links a {
+      font-size: 0.92rem;
+      font-weight: 500;
+      color: var(--ink-muted);
+      transition: color 0.2s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--terracotta);
+    }
+
+    .nav-cta {
+      background: var(--virunga-deep);
+      color: #FFFFFF !important;
+      padding: 9px 18px;
+      border-radius: 999px;
+      font-weight: 600 !important;
+      transition: background 0.2s ease !important;
+    }
+
+    .nav-cta:hover {
+      background: var(--terracotta) !important;
+    }
+
+    .menu-btn {
+      display: none;
+      background: none;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 6px 12px;
+      font-size: 0.95rem;
+      color: var(--virunga-deep);
+      cursor: pointer;
+    }
+
+    /* Hero - 5-Second Hook */
+    .hero {
+      padding: 64px 0 56px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.25fr 0.85fr;
+      gap: 48px;
+      align-items: center;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--terracotta);
+      margin-bottom: 16px;
+    }
+
+    .eyebrow::before {
+      content: "";
+      width: 24px;
+      height: 2px;
+      background: var(--terracotta);
+    }
+
+    .hero h1 {
+      font-size: clamp(2.2rem, 4.2vw, 3.35rem);
+      margin-bottom: 20px;
+      letter-spacing: -0.015em;
+    }
+
+    .hero h1 em {
+      font-style: italic;
+      color: var(--terracotta);
+    }
+
+    .hero-lead {
+      font-size: 1.12rem;
+      color: var(--ink-muted);
+      max-width: 58ch;
+      margin-bottom: 28px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-bottom: 36px;
+    }
+
+    .btn-primary {
+      background: var(--terracotta);
+      color: #FFFFFF;
+      padding: 14px 26px;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 0.96rem;
+      transition: transform 0.15s ease, background 0.2s ease;
+    }
+
+    .btn-primary:hover {
+      background: var(--terracotta-dark);
+      transform: translateY(-1px);
+    }
+
+    .btn-secondary {
+      background: var(--bg-white);
+      color: var(--virunga-deep);
+      border: 1px solid var(--border);
+      padding: 14px 26px;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 0.96rem;
+      transition: border-color 0.2s ease, transform 0.15s ease;
+    }
+
+    .btn-secondary:hover {
+      border-color: var(--virunga-deep);
+      transform: translateY(-1px);
+    }
+
+    /* Proof Bar */
+    .proof-strip {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+    }
+
+    .proof-stat strong {
+      display: block;
+      font-family: 'Fraunces', Georgia, serif;
+      font-size: 1.45rem;
+      color: var(--virunga-deep);
+      line-height: 1.15;
+    }
+
+    .proof-stat span {
+      font-size: 0.84rem;
+      color: var(--ink-muted);
+      display: block;
+      margin-top: 4px;
+    }
+
+    /* Portrait Card */
+    .portrait-card {
+      position: relative;
+      background: var(--virunga-deep);
+      border-radius: var(--radius-lg);
+      padding: 14px;
+      box-shadow: var(--shadow-soft);
+    }
+
+    .portrait-card img {
+      width: 100%;
+      aspect-ratio: 4 / 4.6;
+      object-fit: cover;
+      object-position: center top;
+      border-radius: 12px;
+    }
+
+    .portrait-caption {
+      padding: 14px 8px 4px;
+      color: #EBF0EC;
+      font-size: 0.85rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .portrait-caption span.badge {
+      background: rgba(255, 255, 255, 0.12);
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 0.76rem;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    /* Shared Section Styling */
+    section {
+      padding: 76px 0;
+    }
+
+    .section-mist {
+      background: var(--bg-mist);
+    }
+
+    .section-header {
+      max-width: 680px;
+      margin-bottom: 44px;
+    }
+
+    .section-tag {
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      color: var(--terracotta);
+      margin-bottom: 10px;
+      display: block;
+    }
+
+    .section-header h2 {
+      font-size: clamp(1.8rem, 3.2vw, 2.5rem);
+      margin-bottom: 14px;
+    }
+
+    .section-header p {
+      color: var(--ink-muted);
+      font-size: 1.05rem;
+    }
+
+    /* Proof in Practice (Grassroots Photo + Work Pillars) */
+    .practice-layout {
+      display: grid;
+      grid-template-columns: 1.05fr 1fr;
+      gap: 40px;
+      align-items: start;
+    }
+
+    .field-photo-card {
+      background: var(--bg-white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-soft);
+    }
+
+    .field-photo-card img {
+      width: 100%;
+      aspect-ratio: 16 / 11;
+      object-fit: cover;
+    }
+
+    .field-photo-body {
+      padding: 22px 24px;
+    }
+
+    .field-photo-body h3 {
+      font-size: 1.2rem;
+      margin-bottom: 8px;
+    }
+
+    .field-photo-body p {
+      font-size: 0.94rem;
+      color: var(--ink-muted);
+    }
+
+    .work-cards {
+      display: grid;
+      gap: 18px;
+    }
+
+    .work-card {
+      background: var(--bg-white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 22px 24px;
+      transition: border-color 0.2s ease, transform 0.2s ease;
+    }
+
+    .work-card:hover {
+      border-color: var(--virunga-deep);
+      transform: translateY(-2px);
+    }
+
+    .work-card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+      margin-bottom: 8px;
+    }
+
+    .work-card h3 {
+      font-size: 1.15rem;
+    }
+
+    .work-link {
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--terracotta);
+      white-space: nowrap;
+    }
+
+    .work-card p {
+      font-size: 0.94rem;
+      color: var(--ink-muted);
+    }
+
+    /* Story & Lake Mutanda Anchor */
+    .mutanda-banner {
+      position: relative;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      margin-bottom: 44px;
+      box-shadow: var(--shadow-soft);
+    }
+
+    .mutanda-banner img {
+      width: 100%;
+      height: 400px;
+      object-fit: cover;
+      object-position: center 45%;
+    }
+
+    .mutanda-overlay {
+      background: linear-gradient(to top, rgba(20, 43, 39, 0.92), rgba(20, 43, 39, 0.25) 65%, transparent);
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: flex-end;
+      padding: 28px 32px;
+      color: #FFFFFF;
+    }
+
+    .mutanda-overlay p {
+      max-width: 62ch;
+      font-size: 0.96rem;
+      line-height: 1.55;
+      color: #F2F5F3;
+    }
+
+    .mutanda-overlay strong {
+      display: block;
+      font-family: 'Fraunces', Georgia, serif;
+      font-size: 1.25rem;
+      margin-bottom: 4px;
+      color: #FFFFFF;
+    }
+
+    .story-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 44px;
+      align-items: start;
+    }
+
+    .story-prose p {
+      margin-bottom: 18px;
+      font-size: 1.03rem;
+      color: var(--ink);
+    }
+
+    .pull-quote {
+      background: var(--virunga-deep);
+      color: #FFFFFF;
+      padding: 32px;
+      border-radius: var(--radius-lg);
+    }
+
+    .pull-quote blockquote {
+      font-family: 'Fraunces', Georgia, serif;
+      font-size: 1.35rem;
+      font-style: italic;
+      line-height: 1.4;
+      margin-bottom: 16px;
+    }
+
+    .pull-quote cite {
+      font-style: normal;
+      font-size: 0.88rem;
+      color: #C7D6D1;
+      display: block;
+    }
+
+    /* Journey Timeline */
+    .timeline-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 20px;
+    }
+
+    .milestone {
+      background: var(--bg-white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 22px;
+    }
+
+    .milestone-year {
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      color: var(--terracotta);
+      text-transform: uppercase;
+      margin-bottom: 6px;
+      display: block;
+    }
+
+    .milestone h3 {
+      font-size: 1.08rem;
+      margin-bottom: 8px;
+    }
+
+    .milestone p {
+      font-size: 0.9rem;
+      color: var(--ink-muted);
+    }
+
+    /* Writing & Research with Filter Tabs */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 32px;
+    }
+
+    .filter-btn {
+      background: var(--bg-white);
+      border: 1px solid var(--border);
+      color: var(--ink-muted);
+      padding: 8px 16px;
+      border-radius: 999px;
+      font-size: 0.86rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .filter-btn:hover,
+    .filter-btn.active {
+      background: var(--virunga-deep);
+      border-color: var(--virunga-deep);
+      color: #FFFFFF;
+    }
+
+    .writing-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+      gap: 22px;
+    }
+
+    .article-card {
+      background: var(--bg-white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+
+    .article-card:hover {
+      transform: translateY(-2px);
+      border-color: var(--terracotta);
+    }
+
+    .article-card.hidden {
+      display: none;
+    }
+
+    .article-meta {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--terracotta);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      margin-bottom: 10px;
+    }
+
+    .article-card h3 {
+      font-size: 1.12rem;
+      margin-bottom: 10px;
+      line-height: 1.32;
+    }
+
+    .article-card p {
+      font-size: 0.91rem;
+      color: var(--ink-muted);
+      margin-bottom: 18px;
+    }
+
+    .article-card a {
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--virunga-deep);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .article-card a:hover {
+      color: var(--terracotta);
+    }
+
+    /* Leadership & Credentials */
+    .credentials-box {
+      background: var(--bg-white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 36px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 36px;
+      align-items: center;
+    }
+
+    .cred-list {
+      list-style: none;
+      display: grid;
+      gap: 14px;
+    }
+
+    .cred-list li {
+      padding-left: 18px;
+      border-left: 3px solid var(--terracotta);
+      font-size: 0.95rem;
+    }
+
+    .cred-list strong {
+      color: var(--virunga-deep);
+    }
+
+    /* Connect Footer */
+    footer {
+      background: var(--virunga-deep);
+      color: #EBF0EC;
+      padding: 72px 0 40px;
+    }
+
+    .footer-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 32px;
+      padding-bottom: 44px;
+      border-bottom: 1px solid rgba(235, 240, 236, 0.16);
+    }
+
+    .footer-top h2 {
+      color: #FFFFFF;
+      font-size: clamp(1.8rem, 3vw, 2.4rem);
+      max-width: 18ch;
+      margin-bottom: 12px;
+    }
+
+    .footer-top p {
+      color: #C7D6D1;
+      max-width: 48ch;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .footer-pill {
+      background: rgba(255, 255, 255, 0.1);
+      color: #FFFFFF;
+      padding: 12px 20px;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 0.92rem;
+      transition: background 0.2s ease;
+    }
+
+    .footer-pill:hover {
+      background: var(--terracotta);
+    }
+
+    .footer-bottom {
+      padding-top: 24px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 16px;
+      font-size: 0.85rem;
+      color: #9FB3AD;
+    }
+
+    /* Responsive */
+    @media (max-width: 880px) {
+      .hero-grid,
+      .practice-layout,
+      .story-grid,
+      .credentials-box {
+        grid-template-columns: 1fr;
+      }
+
+      .portrait-card {
+        max-width: 420px;
+      }
+
+      .mutanda-banner img {
+        height: 300px;
+      }
+    }
+
+    @media (max-width: 680px) {
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 72px;
+        left: 0;
+        right: 0;
+        background: var(--bg-stone);
+        flex-direction: column;
+        padding: 20px 24px;
+        border-bottom: 1px solid var(--border);
+        align-items: flex-start;
+        gap: 16px;
+      }
+
+      .nav-links.open {
+        display: flex;
+      }
+
+      .menu-btn {
+        display: inline-block;
+      }
+
+      .proof-strip {
+        grid-template-columns: 1fr;
+        gap: 14px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="container nav-wrap">
+      <a href="#" class="brand">GUMISIRIZA<span>.</span></a>
+      <button class="menu-btn" aria-label="Toggle Menu" onclick="document.querySelector('.nav-links').classList.toggle('open')">Menu ☰</button>
+      <ul class="nav-links">
+        <li><a href="#work">Work &amp; Proof</a></li>
+        <li><a href="#story">My Story</a></li>
+        <li><a href="#journey">Journey</a></li>
+        <li><a href="#writing">Writing</a></li>
+        <li><a href="#connect" class="nav-cta">Connect</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- Hero: 5-Second Hook + Portrait -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">Micheal Gumisiriza · Uganda · East Africa</span>
+        <h1>Shifting power and capital to <em>community-led</em> solutions.</h1>
+        <p class="hero-lead">
+          I am a development practitioner, partnerships builder, and writer. As Programme Lead at Cohere, I work alongside refugee-led and grassroots organisations across Africa to replace top-down aid with trust-based, flexible funding.
+        </p>
+        <div class="hero-actions">
+          <a href="#writing" class="btn-primary">Read My Published Writing</a>
+          <a href="#work" class="btn-secondary">See Frontline Work</a>
+        </div>
+
+        <!-- Proof Over Claims Strip -->
+        <div class="proof-strip">
+          <div class="proof-stat">
+            <strong>500+ RLOs &amp; CBOs</strong>
+            <span>Grassroots organisations amplified to global funders</span>
+          </div>
+          <div class="proof-stat">
+            <strong>2026–2027</strong>
+            <span>Obama Foundation Africa Leader</span>
+          </div>
+          <div class="proof-stat">
+            <strong>12+ Essays</strong>
+            <span>Published in The New Humanitarian, FMR &amp; ODI</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="portrait-card">
+        <img src="portrait.jpg" alt="Portrait of Micheal Gumisiriza" />
+        <div class="portrait-caption">
+          <span>Programme Lead · Cohere</span>
+          <span class="badge">Based in Uganda</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Proof in Action: Grassroots Interaction + Work Pillars -->
+  <section id="work" class="section-mist">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">01 / Proof &amp; Practice</span>
+        <h2>Working alongside people shaping their own futures.</h2>
+        <p>
+          Real localisation happens when frontline leaders hold decision-making power—not just seats at the table. Here is how I put that into practice.
+        </p>
+      </div>
+
+      <div class="practice-layout">
+        <figure class="field-photo-card">
+          <img src="grassroots-leaders.jpg" alt="Micheal Gumisiriza facilitating a strategy session with grassroots leaders and humanitarian partners" loading="lazy" />
+          <figcaption class="field-photo-body">
+            <h3>Proximity Over Theory</h3>
+            <p>
+              Facilitating a joint planning session with grassroots leaders and humanitarian agency partners—grounding programme strategy directly in community priorities.
+            </p>
+          </figcaption>
+        </figure>
+
+        <div class="work-cards">
+          <div class="work-card">
+            <div class="work-card-top">
+              <h3>Refugee-Led Development</h3>
+              <a href="https://www.wearecohere.org/" target="_blank" rel="noopener" class="work-link">Cohere ↗</a>
+            </div>
+            <p>
+              Leading partnerships, organisational strengthening, and unrestricted grantmaking alongside refugee-led organisations across Uganda, Kenya, Sudan, DRC, and beyond.
+            </p>
+          </div>
+
+          <div class="work-card">
+            <div class="work-card-top">
+              <h3>Ecosystem &amp; Peer Learning</h3>
+              <a href="https://reframe.network/" target="_blank" rel="noopener" class="work-link">Reframe.network ↗</a>
+            </div>
+            <p>
+              Connecting grassroots innovators and practitioners across countries so community-driven evidence and climate resilience models reach funders and policymakers directly.
+            </p>
+          </div>
+
+          <div class="work-card">
+            <div class="work-card-top">
+              <h3>Community-Rooted Enterprise</h3>
+              <a href="#connect" class="work-link">Collaborate →</a>
+            </div>
+            <p>
+              Applying lessons from co-founding Byoma Plumbers in Kabale to practical enterprise, agricultural value addition, and community finance that build lasting economic agency.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- First-Person Story + Lake Mutanda -->
+  <section id="story">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">02 / Roots &amp; Story</span>
+        <h2>Rooted by Lake Mutanda, learning across borders.</h2>
+      </div>
+
+      <div class="mutanda-banner">
+        <img src="lake-mutanda.jpg" alt="View across Lake Mutanda toward the Virunga volcanoes near Micheal Gumisiriza's home in southwestern Uganda" loading="lazy" />
+        <div class="mutanda-overlay">
+          <div>
+            <strong>Lake Mutanda &amp; the Virunga Horizon, Southwestern Uganda</strong>
+            <p>
+              Growing up in Kigezi taught me that resilience is never abstract—it is built through neighbourly trust, shared labour, and deep respect for the land.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="story-grid">
+        <div class="story-prose">
+          <p>
+            My name, <strong>Gumisiriza</strong>, means <em>“persevere.”</em> Over time, I have come to understand it not simply as an instruction to endure, but as an invitation to keep learning, recognise the people and systems that open doors, and create more room for others.
+          </p>
+          <p>
+            I grew up in southwestern Uganda, where education, family, and community solidarity shaped my early years. I trained as a teacher at Kyambogo University, taught French at Kigezi High School, studied across Italy, Belgium, and France through an Erasmus Mundus Master’s, completed a research internship in Iceland, and returned home to co-found Byoma Plumbers with my younger brother in Kabale.
+          </p>
+          <p>
+            In 2021, I joined Xavier Project (now Cohere) in Rwamwanja. Working side by side with refugee leaders and grassroots organisers transformed how I view aid, power, and expertise. People are never just recipients of assistance—they are builders, organisers, and experts in their own realities.
+          </p>
+        </div>
+
+        <aside class="pull-quote">
+          <blockquote>
+            “People are more than the circumstances that define them. When trust and flexible resources meet local knowledge, communities build what external plans never could.”
+          </blockquote>
+          <cite>— Micheal Gumisiriza</cite>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- Journey Milestones -->
+  <section id="journey" class="section-mist">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">03 / The Journey</span>
+        <h2>A path shaped by teaching, enterprise, and frontline partnership.</h2>
+      </div>
+
+      <div class="timeline-grid">
+        <div class="milestone">
+          <span class="milestone-year">2005 — 2008</span>
+          <h3>Foundation in Education</h3>
+          <p>Bachelor of Arts with Education at Kyambogo University, building a lifelong commitment to learning and mentorship.</p>
+        </div>
+        <div class="milestone">
+          <span class="milestone-year">2010 — 2015</span>
+          <h3>Classroom &amp; Mentorship</h3>
+          <p>Taught French at Kigezi High School in Kabale, leading student mentorship and curriculum development.</p>
+        </div>
+        <div class="milestone">
+          <span class="milestone-year">2015 — 2017</span>
+          <h3>Global Perspectives</h3>
+          <p>Erasmus Mundus Master’s in Sustainable Territorial and Local Development across Italy, Belgium, and France, plus a research internship in Iceland.</p>
+        </div>
+        <div class="milestone">
+          <span class="milestone-year">2018 — 2021</span>
+          <h3>Local Enterprise</h3>
+          <p>Co-founded and helped lead Byoma Plumbers in Kabale, pioneering a shared-tools model for local technicians.</p>
+        </div>
+        <div class="milestone">
+          <span class="milestone-year">2021 — Present</span>
+          <h3>Programme Leadership</h3>
+          <p>Progressed from Programme Officer in Rwamwanja to Programme Lead at Cohere, overseeing partnerships, learning, and community-led grantmaking.</p>
+        </div>
+        <div class="milestone">
+          <span class="milestone-year">2026 — 2027</span>
+          <h3>Leadership Fellowships</h3>
+          <p>Selected for the Obama Foundation Africa Leaders programme and Issroff Family Foundation Board Leadership Training.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Ideas, Writing & Research -->
+  <section id="writing">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">04 / Ideas &amp; Writing</span>
+        <h2>Questions worth staying with.</h2>
+        <p>
+          Essays, policy opinions, and field research challenging conventional humanitarian assumptions and making the case for trust-based philanthropy.
+        </p>
+      </div>
+
+      <div class="filter-bar" role="tablist" aria-label="Filter publications">
+        <button class="filter-btn active" data-filter="all">All Work (13)</button>
+        <button class="filter-btn" data-filter="policy">Humanitarian &amp; Policy</button>
+        <button class="filter-btn" data-filter="cohere">Cohere Insights</button>
+        <button class="filter-btn" data-filter="research">Research &amp; Audio</button>
+      </div>
+
+      <div class="writing-grid">
+        <!-- Humanitarian & Policy -->
+        <article class="article-card" data-category="policy">
+          <div>
+            <div class="article-meta">The New Humanitarian · 13 May 2026</div>
+            <h3>Moving beyond “victimhood” in the localisation debate</h3>
+            <p>Why localisation conversations must move past narrow narratives of vulnerability toward genuine power transfer.</p>
+          </div>
+          <a href="https://www.thenewhumanitarian.org/authors/micheal-gumisiriza" target="_blank" rel="noopener">Read on The New Humanitarian ↗</a>
+        </article>
+
+        <article class="article-card" data-category="policy">
+          <div>
+            <div class="article-meta">Forced Migration Review · Nov 2025</div>
+            <h3>When climate change blows off your roof and nobody comes: a refugee's reality check</h3>
+            <p>A frontline reflection on climate shocks, survival, and why climate resilience must start with proximity and trust.</p>
+          </div>
+          <a href="https://www.fmreview.org/climate-choices/gumisiriza/" target="_blank" rel="noopener">Read in Forced Migration Review ↗</a>
+        </article>
+
+        <article class="article-card" data-category="policy">
+          <div>
+            <div class="article-meta">Humanitarian Practice Network / ODI · Nov 2025</div>
+            <h3>Clothes don't fill empty stomachs: aid must begin with what people want and need</h3>
+            <p>On listening to people’s self-defined priorities rather than designing assistance around external assumptions.</p>
+          </div>
+          <a href="https://odihpn.org" target="_blank" rel="noopener">Visit ODI / HPN ↗</a>
+        </article>
+
+        <article class="article-card" data-category="policy">
+          <div>
+            <div class="article-meta">The New Humanitarian · 11 July 2025</div>
+            <h3>Rights, not rations: How human relationships can reshape refugee policy</h3>
+            <p>Exploring how enduring human relationships and agency can transform refugee policy beyond basic handouts.</p>
+          </div>
+          <a href="https://www.thenewhumanitarian.org/opinion/2025/07/11/rights-not-rations-how-human-relationships-can-reshape-refugee-policy" target="_blank" rel="noopener">Read on The New Humanitarian ↗</a>
+        </article>
+
+        <article class="article-card" data-category="policy">
+          <div>
+            <div class="article-meta">The New Humanitarian · 16 April 2025</div>
+            <h3>What if we stopped aid altogether?</h3>
+            <p>A candid provocation on aid dependency, institutional self-preservation, and what communities build when trusted.</p>
+          </div>
+          <a href="https://www.thenewhumanitarian.org/opinion/2025/04/16/what-if-we-stopped-aid-altogether-refugee-uganda" target="_blank" rel="noopener">Read on The New Humanitarian ↗</a>
+        </article>
+
+        <!-- Cohere Insights -->
+        <article class="article-card" data-category="cohere">
+          <div>
+            <div class="article-meta">Cohere Blog · 15 Sep 2026</div>
+            <h3>What If We Stopped Asking What Refugees Need, and Started Asking What They Could Build?</h3>
+            <p>Lessons from Rwamwanja refugee settlement on shifting from deficit framing to investing in local enterprise.</p>
+          </div>
+          <a href="https://blogs.wearecohere.org/index.php/author/michael-gumisiriza/" target="_blank" rel="noopener">Read on Cohere Blog ↗</a>
+        </article>
+
+        <article class="article-card" data-category="cohere">
+          <div>
+            <div class="article-meta">Cohere Blog · 5 Feb 2026</div>
+            <h3>Leaning In and Listening from the Ground: Insights from a conference with Rwamwanja refugee farmers</h3>
+            <p>What agricultural innovators in Rwamwanja taught us about climate adaptation and market access.</p>
+          </div>
+          <a href="https://blogs.wearecohere.org/index.php/author/michael-gumisiriza/" target="_blank" rel="noopener">Read on Cohere Blog ↗</a>
+        </article>
+
+        <article class="article-card" data-category="cohere">
+          <div>
+            <div class="article-meta">Cohere Blog · 30 July 2025</div>
+            <h3>Voices from the Ground: What a Refugee Barber Told Me That No Donor Ever Has</h3>
+            <p>A story about dignity, everyday entrepreneurship, and the insights missed by boardroom strategy.</p>
+          </div>
+          <a href="https://blogs.wearecohere.org/index.php/author/michael-gumisiriza/" target="_blank" rel="noopener">Read on Cohere Blog ↗</a>
+        </article>
+
+        <article class="article-card" data-category="cohere">
+          <div>
+            <div class="article-meta">Cohere Blog · 8 May 2025</div>
+            <h3>“Akagasente”: What Trusting Frontline Leaders Really Looks Like in Philanthropy</h3>
+            <p>Unpacking practical trust, proportionate due diligence, and respectful relationships with community leaders.</p>
+          </div>
+          <a href="https://blogs.wearecohere.org/index.php/author/michael-gumisiriza/" target="_blank" rel="noopener">Read on Cohere Blog ↗</a>
+        </article>
+
+        <article class="article-card" data-category="cohere">
+          <div>
+            <div class="article-meta">Cohere Blog · 2 May 2025</div>
+            <h3>Reimagining Philanthropy: Why Unrestricted Funding is a Lifeline Now, Not a Risk</h3>
+            <p>Why multi-year, unrestricted capital enables grassroots organisations to adapt faster than rigid project grants.</p>
+          </div>
+          <a href="https://blogs.wearecohere.org/index.php/author/michael-gumisiriza/" target="_blank" rel="noopener">Read on Cohere Blog ↗</a>
+        </article>
+
+        <!-- Research & Audio -->
+        <article class="article-card" data-category="research">
+          <div>
+            <div class="article-meta">Migration Policy Institute · Podcast · Jan 2026</div>
+            <h3>Humanitarian Assistance in a Time of Deep Foreign Aid Cuts</h3>
+            <p>A podcast conversation on how local and refugee-led responders are navigating shrinking global aid budgets.</p>
+          </div>
+          <a href="https://migrationpolicy.org" target="_blank" rel="noopener">Explore MPI Podcast ↗</a>
+        </article>
+
+        <article class="article-card" data-category="research">
+          <div>
+            <div class="article-meta">ResearchGate / Cohere · Measurement Study</div>
+            <h3>Communities are the Experts: Testing a Measure of Organizational Capacity (Org-CapCPS)</h3>
+            <p>Applied research evaluating community-based problem-solving capacity beyond traditional compliance checklists.</p>
+          </div>
+          <a href="https://www.researchgate.net/" target="_blank" rel="noopener">View on ResearchGate ↗</a>
+        </article>
+
+        <article class="article-card" data-category="research">
+          <div>
+            <div class="article-meta">ResearchGate · Field Study · May 2021</div>
+            <h3>Age, Gender and Disability in Settled Refugee Communities in Uganda</h3>
+            <p>Empirical analysis of intersecting barriers facing children and adults with disabilities in Ugandan refugee settlements.</p>
+          </div>
+          <a href="https://www.researchgate.net/publication/351436921_Age_Gender_and_Disability_in_settled_Refugee_Communities_in_Uganda" target="_blank" rel="noopener">Read Research Paper ↗</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Leadership & Governance -->
+  <section class="section-mist">
+    <div class="container">
+      <div class="credentials-box">
+        <div>
+          <span class="section-tag">05 / Leadership &amp; Governance</span>
+          <h2 style="margin-bottom: 14px;">Learning with others, contributing beyond roles.</h2>
+          <p style="color: var(--ink-muted);">
+            “I am not coming as someone who has arrived. I am coming as someone who is still becoming.”
+          </p>
+        </div>
+
+        <ul class="cred-list">
+          <li><strong>Obama Foundation Africa Leaders</strong> · Cohort 2026–2027</li>
+          <li><strong>Issroff Family Foundation</strong> · Board Leadership Training (2026)</li>
+          <li><strong>Re-Alliance</strong> · Advisory Council Member</li>
+          <li><strong>Education</strong> · Erasmus Mundus Master’s (Europe) &amp; Kyambogo University (Uganda)</li>
+          <li><strong>Working Languages</strong> · English &amp; French</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer / Connect -->
+  <footer id="connect">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <h2>Good work begins with good conversations.</h2>
+          <p>
+            Reach out for speaking panels, writing commissions, research collaborations, or partnerships supporting grassroots and refugee-led leadership.
+          </p>
+        </div>
+
+        <div class="footer-links">
+          <a href="https://linkedin.com" target="_blank" rel="noopener" class="footer-pill">LinkedIn ↗</a>
+          <a href="https://www.thenewhumanitarian.org/authors/micheal-gumisiriza" target="_blank" rel="noopener" class="footer-pill">The New Humanitarian ↗</a>
+          <a href="https://www.obama.org/programs/leaders/africa/2026-2027/micheal-gumisiriza/" target="_blank" rel="noopener" class="footer-pill">Obama Foundation Profile ↗</a>
+          <a href="https://reframe.network/rlo/micheal-cohere" target="_blank" rel="noopener" class="footer-pill">Reframe Network ↗</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 Micheal Gumisiriza · A journey of becoming.</span>
+        <span>Uganda · East Africa</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Interactive Filter Script -->
+  <script>
+    const buttons = document.querySelectorAll('.filter-btn');
+    const cards = document.querySelectorAll('.article-card');
+
+    buttons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        buttons.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+
+        const filter = btn.getAttribute('data-filter');
+        cards.forEach(card => {
+          if (filter === 'all' || card.getAttribute('data-category') === filter) {
+            card.classList.remove('hidden');
+          } else {
+            card.classList.add('hidden');
+          }
+        });
+      });
+    });
+  </script>
+</body>
+</html>
